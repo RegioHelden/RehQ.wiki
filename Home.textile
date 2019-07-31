@@ -4,9 +4,9 @@ h2. Adding Snippets
 
 When you want to extend the RehQ plugin further by adding more snippets, a few things should be regarded:
 
-* The filename should contain the snippets purpose and trigger and has to end with .sublime-snippet (see "the naming section":#naming for further reference)
+* The filename should contain the snippets purpose and trigger and has to end with .sublime-snippet (see the "naming section":#naming for further reference)
 * The snippets should be located in the (top level) _Snippets_ folder
-* The snippets should be well formed, to be discovered by the _Show available snippets_ command (see "the attributes section":#attributes
+* The snippets should be well formed, to be discovered by the _Show available snippets_ command (see table in the "creating snippets section":#creating-snippets)
 
 Snippets in Sublime Text (ST) are stored as xml documents. All snippets therefore have to be valid xml.
 For further information on Snippets in ST you may refer to "this blog post":https://webdevstudios.com/2016/08/16/snippets-saved-life-how-sublime-text-3-snippets-changed-everything/ (or just google "sublime text snippets" :-)
